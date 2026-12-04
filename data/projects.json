@@ -1,0 +1,306 @@
+[
+ {
+  "kind": "ghl",
+  "href": "https://abujareeda.leadxpertai.com/systems#system-01",
+  "img": "img/sys-01.jpg",
+  "badge": "GoHighLevel system 01",
+  "title": "Funnel & Lead Generation System",
+  "text": "A branded three step path from cold click to captured lead.",
+  "chips": [
+   "Funnels & Websites",
+   "Forms",
+   "Sub domains",
+   "Split Testing"
+  ]
+ },
+ {
+  "kind": "ghl",
+  "href": "https://abujareeda.leadxpertai.com/systems#system-02",
+  "img": "img/sys-02.jpg",
+  "badge": "GoHighLevel system 02",
+  "title": "CRM & Pipeline Automation",
+  "text": "A pipeline where every stage is an action, not a mood.",
+  "chips": [
+   "Opportunities",
+   "Pipelines",
+   "Source Attribution",
+   "Saved Filters"
+  ]
+ },
+ {
+  "kind": "ghl",
+  "href": "https://abujareeda.leadxpertai.com/systems#system-03",
+  "img": "img/sys-03.jpg",
+  "badge": "GoHighLevel system 03",
+  "title": "Email & SMS Follow Up Automation",
+  "text": "Follow up that never forgets a lead, and tests itself while it runs.",
+  "chips": [
+   "Workflows",
+   "Email & SMS",
+   "Split Testing",
+   "Reply Gating"
+  ]
+ },
+ {
+  "kind": "ghl",
+  "href": "https://abujareeda.leadxpertai.com/systems#system-04",
+  "img": "img/sys-04.jpg",
+  "badge": "GoHighLevel system 04",
+  "title": "Calendar & Appointment Booking",
+  "text": "Ask for the call while the intent is still hot.",
+  "chips": [
+   "Calendars",
+   "Inline Booking",
+   "Reminders",
+   "No Show Recovery"
+  ]
+ },
+ {
+  "kind": "ghl",
+  "href": "https://abujareeda.leadxpertai.com/systems#system-05",
+  "img": "img/sys-05.jpg",
+  "badge": "GoHighLevel system 05",
+  "title": "A2P 10DLC & Trust Center Compliance",
+  "text": "The registration that decides whether your SMS ever arrives.",
+  "chips": [
+   "Trust Center",
+   "A2P 10DLC",
+   "SHAKEN/STIR",
+   "CNAM"
+  ]
+ },
+ {
+  "kind": "ghl",
+  "href": "https://abujareeda.leadxpertai.com/systems#system-06",
+  "img": "img/sys-06.jpg",
+  "badge": "GoHighLevel system 06",
+  "title": "Tracking & Reporting Dashboard",
+  "text": "If it isn’t measured, it isn’t a system.",
+  "chips": [
+   "Dashboards",
+   "Reporting",
+   "Conversions API",
+   "Attribution"
+  ]
+ },
+ {
+  "kind": "ghl",
+  "href": "https://abujareeda.leadxpertai.com/systems#system-07",
+  "img": "img/sys-07.jpg",
+  "badge": "GoHighLevel system 07",
+  "title": "Conversion Landing Pages",
+  "text": "One offer, one page, one thing to do next.",
+  "chips": [
+   "Funnels & Websites",
+   "Landing Pages",
+   "Offer Design",
+   "Conversion Copy"
+  ]
+ },
+ {
+  "kind": "ghl",
+  "href": "https://abujareeda.leadxpertai.com/systems#system-08",
+  "img": "img/sys-08.jpg",
+  "badge": "GoHighLevel system 08",
+  "title": "API & Webhook Integrations",
+  "text": "We build complicated workflows with API and webhooks.",
+  "chips": [
+   "Webhooks",
+   "REST APIs",
+   "JSON Payloads",
+   "Conversions API",
+   "Custom Values"
+  ]
+ },
+ {
+  "kind": "ghl",
+  "href": "https://abujareeda.leadxpertai.com/systems#system-09",
+  "img": "img/sys-09.jpg",
+  "badge": "GoHighLevel system 09",
+  "title": "Recruitment Pipeline & Application Routing",
+  "text": "The same machine, pointed at hiring instead of sales.",
+  "chips": [
+   "Opportunities",
+   "Surveys & Forms",
+   "Workflows",
+   "Conditional Routing"
+  ]
+ },
+ {
+  "kind": "ai",
+  "href": "https://leadxpertai.com/#team",
+  "img": null,
+  "badge": "AI build",
+  "title": "LeadXpert AI Team",
+  "text": "Nine AI employees that run my agency's daily operations. Scout researches leads, Reach drafts outreach, Closer answers scope questions, Onboard welcomes clients, Trend researches content, Scribe writes, Pixel designs, Rank publishes SEO pages and Ops runs the daily meeting and inspects everything. They clock in every hour on GitHub Actions.",
+  "chips": [
+   "Python",
+   "GitHub Actions",
+   "LLM APIs",
+   "Apps Script"
+  ]
+ },
+ {
+  "kind": "ai",
+  "href": "https://leadxpertai.com/#team",
+  "img": null,
+  "badge": "AI build",
+  "title": "Bot Office",
+  "text": "A passkey protected office dashboard where the AI team walks around, sits at desks, holds a daily brainstorm and reports what it did. I give orders from my phone.",
+  "chips": [
+   "Python",
+   "HTML",
+   "Vercel"
+  ]
+ },
+ {
+  "kind": "ai",
+  "href": null,
+  "img": null,
+  "badge": "AI build",
+  "title": "LinkedIn Content Engine",
+  "text": "Researches the week's topics, writes the post, designs a branded PDF carousel, inspects every claim and publishes it to LinkedIn each day, with a growth chart in the office.",
+  "chips": [
+   "Python",
+   "LinkedIn API",
+   "Headless Chrome"
+  ]
+ },
+ {
+  "kind": "ai",
+  "href": "https://abujareeda.leadxpertai.com/insights",
+  "img": null,
+  "badge": "AI build",
+  "title": "Insights SEO Engine",
+  "text": "Finds what people actually search, writes one search focused page a day, checks its quality and publishes it to my portfolio with its own sitemap.",
+  "chips": [
+   "Python",
+   "Vercel",
+   "SEO"
+  ]
+ },
+ {
+  "kind": "ai",
+  "href": null,
+  "img": null,
+  "badge": "AI build",
+  "title": "GHL Builder",
+  "text": "A local admin panel: a client brief goes in, a build sheet comes out, and it creates tags, custom fields, custom values, calendars and email templates in a sub account through the GoHighLevel API, then audits the result.",
+  "chips": [
+   "Python",
+   "GoHighLevel API v2"
+  ]
+ },
+ {
+  "kind": "ai",
+  "href": "https://abujareeda.leadxpertai.com",
+  "img": null,
+  "badge": "AI build",
+  "title": "Portfolio Site",
+  "text": "My own portfolio with case studies, GoHighLevel service pages, packages and a booking flow, pre rendered for search and deployed on Vercel.",
+  "chips": [
+   "React",
+   "Vite",
+   "Vercel"
+  ]
+ },
+ {
+  "kind": "web",
+  "href": "https://leadxpertai.com",
+  "img": null,
+  "badge": "My own venture",
+  "title": "Lead Xpert AI",
+  "text": "My own agency: premium websites, high converting funnels and fully automated GoHighLevel CRM systems for B2B service businesses, agencies, consultancies and clinics. I built the brand, the site and the delivery systems behind it, and I run the client work through it.",
+  "chips": [
+   "Next.js",
+   "GoHighLevel",
+   "Funnels",
+   "CRM Automation"
+  ]
+ },
+ {
+  "kind": "web",
+  "href": "https://lead-mailer.vercel.app",
+  "img": null,
+  "badge": "Web build",
+  "title": "Lead Mailer",
+  "text": "Automated multi step email sequences for leads sitting in a Google Sheet, sent from your own domain: day delayed follow ups that skip anyone who already opened, open/click tracking, one click unsubscribe and a suppression list, with progress written back to the sheet.",
+  "chips": [
+   "Next.js",
+   "TypeScript",
+   "Google Sheets API",
+   "Resend",
+   "Upstash Redis"
+  ]
+ },
+ {
+  "kind": "web",
+  "href": "https://lscarsusa.com",
+  "img": null,
+  "badge": "Web build",
+  "title": "LS Cars USA",
+  "text": "Dealership site for a curated selection of modern performance and luxury vehicles, each one inspected, detailed and priced with transparency.",
+  "chips": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Vercel"
+  ]
+ },
+ {
+  "kind": "web",
+  "href": "https://sunnyfms.art",
+  "img": null,
+  "badge": "Web build",
+  "title": "Sunny FMS",
+  "text": "Premium dark, terminal style landing page for an AI powered trading intelligence platform for Forex and Binary Options traders.",
+  "chips": [
+   "Next.js 15",
+   "React 19",
+   "TypeScript",
+   "Tailwind CSS"
+  ]
+ },
+ {
+  "kind": "web",
+  "href": "https://twistedchapters.art",
+  "img": null,
+  "badge": "Web build",
+  "title": "Twisted Chapters",
+  "text": "Site for a creative studio helping authors build beautiful brands through graphic design, ghost writing, social media management and content strategy.",
+  "chips": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Vercel"
+  ]
+ },
+ {
+  "kind": "web",
+  "href": "https://bulk-mailer-xi.vercel.app",
+  "img": null,
+  "badge": "Web build",
+  "title": "Bulk Mailer",
+  "text": "Upload a CSV or paste a list, write one email using merge tags, and send it personalised to everyone. Auto detects email and name columns, strips duplicates and invalid addresses. No Google account, no database, nothing stored server side.",
+  "chips": [
+   "Next.js",
+   "TypeScript",
+   "Resend",
+   "CSV Parsing"
+  ]
+ },
+ {
+  "kind": "web",
+  "href": "https://forever-flow-solutions.vercel.app",
+  "img": null,
+  "badge": "Web build",
+  "title": "Forever Flow Solutions",
+  "text": "Lead generation site for a San Diego County leak detection and plumbing company, with same day service positioning built to convert local search traffic into calls.",
+  "chips": [
+   "HTML",
+   "CSS",
+   "JavaScript",
+   "Local SEO"
+  ]
+ }
+]
